@@ -15,7 +15,7 @@ Bu layihə tədbirlərin yaradılması, iştirakçıların qeydiyyata alınması
 
 2. Repozitoriyanı klonlayın və layihə qovluğuna daxil olun:
    ```bash
-   git clone <repo-linkiniz>
+   git clone https://github.com/zilaha06/polaris-event-api.git
    cd polaris-event-api
    ```
 
